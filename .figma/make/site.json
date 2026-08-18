@@ -1,0 +1,10 @@
+{
+  "description": "Showcases a 3D animated salon website offering haircuts, styling, skincare, and beauty services with easy booking and detailed location info.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
